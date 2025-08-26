@@ -1,0 +1,9 @@
+﻿<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="tests\RewardExample.IntegrationTests\RewardExample.IntegrationTests.csproj" Type="Classic C#" />
+    <Project Path="tests\RewardExample.UnitTests\RewardExample.UnitTests.csproj" Type="Classic C#" />
+  </Folder>
+  <Project Path="src\RewardExample.Api\RewardExample.Api.csproj" Type="Classic C#" />
+  <Project Path="src\RewardExample.Integrations\RewardExample.Integrations.csproj" Type="Classic C#" />
+  <Project Path="src\RewardExample\RewardExample.csproj" Type="Classic C#" />
+</Solution>
